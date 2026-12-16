@@ -1,10 +1,37 @@
-<a href="https://ramfaseo.se/en/about/ramin-amirhaeri/"><img src="./assets/hero.svg" width="100%" alt="Ramin Amirhaeri · Founder of Ramfa SEO · Gothenburg, Sweden"></a>
+```python
+#####   ####  ##   ## #### ##   ##
+##  ## ##  ## ### ###  ##  ###  ##
+##  ## ##  ## #######  ##  #### ##
+#####  ###### ## # ##  ##  ## ####
+## ##  ##  ## ##   ##  ##  ##  ###
+##  ## ##  ## ##   ## #### ##   ##
+
+class RaminAmirhaeri:
+    studio = "Ramfa SEO"
+    base = "Gothenburg, SE"
+    languages = "sv", "en", "fa"
+```
 
 # Ramin Amirhaeri
 
-I run [**Ramfa SEO**](https://ramfaseo.se/) in Gothenburg and manage SEO and digital growth at Magic Trading Company (MTC). I work with developers and business owners on technical SEO, WordPress, multilingual sites and the path from search result to enquiry.
+I run [**Ramfa SEO**](https://ramfaseo.se/en/) in Gothenburg and lead SEO and digital growth at Magic Trading Company (MTC). My work spans technical SEO, WordPress and AI search. I also write software. In both, I like finding the small thing that stops someone halfway through a task.
 
-One of my favourite debugging questions is **“What did the customer see after they clicked?”** At MTC, a buyer could submit a quote request and watch the confirmation disappear. The form had reset. Fixing that last step made the outcome clear to the buyer. [Read the case](https://ramfaseo.se/en/case-studies/mtc/).
+At MTC, for example, buyers could send a quote request and then watch the confirmation disappear. The form was resetting too soon. [Here’s what we changed](https://ramfaseo.se/en/case-studies/mtc/).
+
+## Things I’ve built
+
+These projects have private source code. Where I can share the design and the decisions behind it, I’ve linked to a public walkthrough.
+
+| Project | What it does |
+| :--- | :--- |
+| **LINA** | A voice assistant that listens, responds and runs tasks on the same PC. The AI runs locally. |
+| **Ramin Coach** | A Persian coaching dashboard that puts a training plan alongside Garmin activity, recovery and nutrition. |
+| **وایس** | A desktop tool for handling Instagram comments, drafting replies in my voice and following up by direct message. |
+| **Orbiture** | Turns one idea into drafts for several social platforms. I review each version and make the final post myself. |
+| **[MTC Aptiva](https://ramfaseo.se/en/case-studies/mtc-aptiva/)** | Takes a candidate through an assessment and gives the hiring team a PDF report to review. |
+| **[Qotuno](https://ramfaseo.se/en/case-studies/qotuno/)** | Gives a freelancer one shareable quote page where a client can compare packages and get in touch. |
+| **[Ramfaseo App](https://ramfaseo.se/en/case-studies/ramfaseo-app/)** | Brings team tasks, project updates and reporting together so the people doing the work can see what’s next. |
+| **Deep Work Timer** | A small focus timer that keeps count of the sessions I finish each day. |
 
 ## Tools you can run locally
 
