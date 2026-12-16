@@ -1,62 +1,91 @@
-```python
-#####   ####  ##   ## #### ##   ##
-##  ## ##  ## ### ###  ##  ###  ##
-##  ## ##  ## #######  ##  #### ##
-#####  ###### ## # ##  ##  ## ####
-## ##  ##  ## ##   ##  ##  ##  ###
-##  ## ##  ## ##   ## #### ##   ##
+<a href="https://ramfaseo.se/en/about/ramin-amirhaeri/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/identity-light.svg">
+  <img width="100%" src="./assets/identity-dark.svg" alt="Ramin Amirhaeri, founder of Ramfa SEO in Gothenburg. Technical SEO and AI search.">
+</picture></a>
 
-class RaminAmirhaeri:
-    studio = "Ramfa SEO"
-    base = "Gothenburg, SE"
-    languages = "sv", "en", "fa"
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/history-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/history-light.svg">
+  <img width="100%" src="./assets/history-dark.svg" alt="I run Ramfa SEO in Lindholmen, lead SEO and digital growth at MTC, build LINA and Aptiva, and publish practical search tools.">
+</picture>
 
-# Ramin Amirhaeri
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img width="100%" src="./assets/stack-dark.svg" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, PHP, Ollama, WordPress, WooCommerce, Shopify, Analytics, Search Console, Git, GitHub Actions and Vercel">
+</picture>
 
-I run [**Ramfa SEO**](https://ramfaseo.se/en/) in Gothenburg and lead SEO and digital growth at Magic Trading Company (MTC). My work spans technical SEO, WordPress and AI search. I also write software. In both, I like finding the small thing that stops someone halfway through a task.
+<a href="https://github.com/Raminamirhaeri/ramfa-seo-tools/releases/tag/v1.0.0"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/evidence-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/evidence-light.svg">
+  <img width="100%" src="./assets/evidence-dark.svg" alt="Ramfa SEO Tools 1.0.0. Four tools, 22 tests on three Python versions, 11 language groups and 39 sampled pages. Each sampled page had one head and one canonical.">
+</picture></a>
 
-At MTC, for example, buyers could send a quote request and then watch the confirmation disappear. The form was resetting too soon. [Here’s what we changed](https://ramfaseo.se/en/case-studies/mtc/).
+### `~/projects` &nbsp; Selected builds
 
-## Things I’ve built
+I’m [Ramin Amirhaeri](https://ramfaseo.se/en/about/ramin-amirhaeri/). I run [Ramfa SEO](https://ramfaseo.se/en/) and lead SEO and digital growth at [Magic Trading Company](https://ramfaseo.se/en/case-studies/mtc/). These eight projects have private source code. The links open public case studies.
 
-These projects have private source code. Where I can share the design and the decisions behind it, I’ve linked to a public walkthrough.
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>LINA</strong> · <code>Local AI</code><br>
+A voice assistant that listens, responds and runs tasks on the same PC. The AI runs locally.
+</td>
+<td width="50%" valign="top">
+<strong>Ramin Coach</strong> · <code>Training</code><br>
+A Persian dashboard that compares a training plan with Garmin activity, recovery and nutrition.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>Vice</strong> · <code>Instagram</code><br>
+A desktop tool that helps me handle comments, draft replies in my voice and follow up by direct message.
+</td>
+<td width="50%" valign="top">
+<strong>Orbiture</strong> · <code>Publishing</code><br>
+One post becomes a draft for each platform. I review each version and publish it myself.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://ramfaseo.se/en/case-studies/mtc-aptiva/">MTC Aptiva</a></strong> · <code>HR</code><br>
+Candidates complete an assessment. The hiring team gets a PDF report it can review.
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://ramfaseo.se/en/case-studies/qotuno/">Qotuno</a></strong> · <code>Quoting</code><br>
+A freelancer shares one link where a client can compare packages and ask a question.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://ramfaseo.se/en/case-studies/ramfaseo-app/">Ramfaseo App</a></strong> · <code>Operations</code><br>
+A shared workspace for project tasks, team updates and reporting.
+</td>
+<td width="50%" valign="top">
+<strong>Deep Work Timer</strong> · <code>Focus</code><br>
+A small focus timer that keeps count of the sessions I finish each day.
+</td>
+</tr>
+</table>
 
-| Project | What it does |
-| :--- | :--- |
-| **LINA** | A voice assistant that listens, responds and runs tasks on the same PC. The AI runs locally. |
-| **Ramin Coach** | A Persian coaching dashboard that puts a training plan alongside Garmin activity, recovery and nutrition. |
-| **Vice** | A desktop tool for handling Instagram comments, drafting replies in my voice and following up by direct message. |
-| **Orbiture** | Turns one idea into drafts for several social platforms. I review each version and make the final post myself. |
-| **[MTC Aptiva](https://ramfaseo.se/en/case-studies/mtc-aptiva/)** | Takes a candidate through an assessment and gives the hiring team a PDF report to review. |
-| **[Qotuno](https://ramfaseo.se/en/case-studies/qotuno/)** | Gives a freelancer one shareable quote page where a client can compare packages and get in touch. |
-| **[Ramfaseo App](https://ramfaseo.se/en/case-studies/ramfaseo-app/)** | Brings team tasks, project updates and reporting together so the people doing the work can see what’s next. |
-| **Deep Work Timer** | A small focus timer that keeps count of the sessions I finish each day. |
+### `~/tools` &nbsp; [Ramfa SEO Tools](https://github.com/Raminamirhaeri/ramfa-seo-tools)
 
-## Tools you can run locally
+I wrote four offline checks for the handover between an SEO consultant and a developer. The graphs above show a release check on 33 pages across 11 Swedish, English and Persian groups, plus six Insights pages.
 
-[**Ramfa SEO Tools**](https://github.com/Raminamirhaeri/ramfa-seo-tools) is a set of small Python checks for release reviews. Everything runs against saved files. The repository includes passing and failing examples and a test suite.
-
-| When you need to… | Start here |
-| --- | --- |
-| Find duplicate canonical tags after a WordPress theme change | [Check a saved page](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/wordpress.md) |
-| Check return links across Swedish, English and Persian pages | [Compare a language group](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#hreflang) |
-| Check a migration plan against actual server responses | [Trace redirect chains](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#redirects) |
-| Separate a brand mention from a source citation or recommendation | [Summarise reviewed AI answers](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#observations) |
+[WordPress canonicals](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/wordpress.md) · [Hreflang](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#hreflang) · [Redirects](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#redirects) · [AI answer evidence](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#observations) · [Test run](https://github.com/Raminamirhaeri/ramfa-seo-tools/actions/runs/49774267856)
 
 [English guide](https://github.com/Raminamirhaeri/ramfa-seo-tools#readme) · [Svensk guide](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/sv.md) · [راهنمای فارسی](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/fa.md)
 
-## Two investigations worth a closer look
+### `~/notes` &nbsp; Field notes
 
-**[Why a WooCommerce or WordPress release needs a source check](https://insights.ramfaseo.se/wordpress-duplicate-canonical-second-doctype/)**<br>
-A page can look fine while its source contains a second document declaration or two canonical tags. Here’s where I look when a template and an SEO plugin both emit metadata.
+- [A quote request went through. Why did the confirmation disappear?](https://ramfaseo.se/en/case-studies/mtc/)
+- [One WordPress page, two canonical tags. Where did the second one come from?](https://insights.ramfaseo.se/wordpress-duplicate-canonical-second-doctype/)
+- [When an AI answer cites a firm by name, will it also recommend it?](https://ramfaseo.se/en/case-studies/vedette-legal/)
 
-**[How Vedette Legal appeared in Maps and AI search](https://ramfaseo.se/en/case-studies/vedette-legal/)**<br>
-An answer about a named firm cited its website. A separate question asking for suitable firms left it out. The case records which question produced which result and where the evidence came from.
-
-## Work with me
-
-I work in Swedish, English and Persian, remotely or by appointment in Lindholmen, Gothenburg.
+### `~/contact` &nbsp; Lindholmen, Gothenburg
 
 [**SEO-konsult i Göteborg**](https://ramfaseo.se/) · [**English**](https://ramfaseo.se/en/) · [**فارسی**](https://ramfaseo.se/fa/)<br>
 [Contact](https://ramfaseo.se/en/contact/) · [Ramfa SEO Insights](https://insights.ramfaseo.se/) · [LinkedIn](https://www.linkedin.com/in/ramin-amir-haeri/) · [Instagram](https://www.instagram.com/ramin_amirhaeri/)
+
+<sub>Stack icons from <a href="https://simpleicons.org/">Simple Icons</a>.</sub>
