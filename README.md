@@ -26,7 +26,7 @@ These projects have private source code. Where I can share the design and the de
 | :--- | :--- |
 | **LINA** | A voice assistant that listens, responds and runs tasks on the same PC. The AI runs locally. |
 | **Ramin Coach** | A Persian coaching dashboard that puts a training plan alongside Garmin activity, recovery and nutrition. |
-| **وایس** | A desktop tool for handling Instagram comments, drafting replies in my voice and following up by direct message. |
+| **Vice** | A desktop tool for handling Instagram comments, drafting replies in my voice and following up by direct message. |
 | **Orbiture** | Turns one idea into drafts for several social platforms. I review each version and make the final post myself. |
 | **[MTC Aptiva](https://ramfaseo.se/en/case-studies/mtc-aptiva/)** | Takes a candidate through an assessment and gives the hiring team a PDF report to review. |
 | **[Qotuno](https://ramfaseo.se/en/case-studies/qotuno/)** | Gives a freelancer one shareable quote page where a client can compare packages and get in touch. |
