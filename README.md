@@ -1,26 +1,34 @@
-<a href="https://ramfaseo.se/en/about/ramin-amirhaeri/"><picture>
+<picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/identity-mobile-dark.svg">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/identity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/identity-light.svg">
   <img width="100%" src="./assets/identity-dark.svg" alt="Ramin Amirhaeri, founder of Ramfa SEO in Gothenburg. Technical SEO and AI search.">
-</picture></a>
+</picture>
 
 <picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/history-mobile-dark.svg">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/history-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/history-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/history-light.svg">
   <img width="100%" src="./assets/history-dark.svg" alt="I run Ramfa SEO in Lindholmen, lead SEO and digital growth at MTC, build LINA and Aptiva, and publish practical search tools.">
 </picture>
 
 <picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
   <img width="100%" src="./assets/stack-dark.svg" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, PHP, Ollama, WordPress, WooCommerce, Shopify, Analytics, Search Console, Git, GitHub Actions and Vercel">
 </picture>
 
-<a href="https://github.com/Raminamirhaeri/ramfa-seo-tools/releases/tag/v1.0.0"><picture>
+<picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/evidence-mobile-dark.svg">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/evidence-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/evidence-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/evidence-light.svg">
   <img width="100%" src="./assets/evidence-dark.svg" alt="Ramfa SEO Tools 1.0.0. Four tools, 22 tests on three Python versions, 11 language groups and 39 sampled pages. Each sampled page had one head and one canonical.">
-</picture></a>
+</picture>
 
 ### `~/projects` &nbsp; Selected builds
 
