@@ -1,64 +1,35 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="Ramin Amirhaeri — Digital Growth, Technical SEO & AI Systems" width="100%" />
+<a href="https://ramfaseo.se/en/about/ramin-amirhaeri/"><img src="./assets/hero.svg" width="100%" alt="Ramin Amirhaeri · Founder of Ramfa SEO · Gothenburg, Sweden"></a>
 
-[**Website ↗**](https://ramfaseo.se/) · [**Articles ↗**](https://insights.ramfaseo.se/) · [**Instagram @ramin_amirhaeri ↗**](https://www.instagram.com/ramin_amirhaeri/)
-</div>
+# Ramin Amirhaeri
 
-### Hey, I'm Ramin 👋
+I run [**Ramfa SEO**](https://ramfaseo.se/) in Gothenburg and manage SEO and digital growth at Magic Trading Company (MTC). I work with developers and business owners on technical SEO, WordPress, multilingual sites and the path from search result to enquiry.
 
-I work on **digital growth, technical SEO and the systems behind websites**. I founded **Ramfa SEO** and I'm based in Sweden.
+One of my favourite debugging questions is **“What did the customer see after they clicked?”** At MTC, a buyer could submit a quote request and watch the confirmation disappear. The form had reset. Fixing that last step made the outcome clear to the buyer. [Read the case](https://ramfaseo.se/en/case-studies/mtc/).
 
-My work often starts with a simple question: what's stopping this site from working as well as it should? That can lead to a crawl or indexing investigation, a WordPress performance fix, or an AI workflow that takes a repetitive task off someone's plate.
+## Tools you can run locally
 
-I've worked with WordPress, Shopify and custom platforms, alongside product, design and engineering teams. I like staying involved from the first diagnosis through implementation and checking what changed.
+[**Ramfa SEO Tools**](https://github.com/Raminamirhaeri/ramfa-seo-tools) is a set of small Python checks for release reviews. Everything runs against saved files. The repository includes passing and failing examples and a test suite.
 
-### What I work on
+| When you need to… | Start here |
+| --- | --- |
+| Find duplicate canonical tags after a WordPress theme change | [Check a saved page](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/wordpress.md) |
+| Check return links across Swedish, English and Persian pages | [Compare a language group](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#hreflang) |
+| Check a migration plan against actual server responses | [Trace redirect chains](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#redirects) |
+| Separate a brand mention from a source citation or recommendation | [Summarise reviewed AI answers](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/inputs.md#observations) |
 
-<div align="center">
-  <img src="./assets/capabilities.svg" alt="Capabilities: technical SEO, web engineering, AI and automation, measurement" width="100%" />
-</div>
+[English guide](https://github.com/Raminamirhaeri/ramfa-seo-tools#readme) · [Svensk guide](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/sv.md) · [راهنمای فارسی](https://github.com/Raminamirhaeri/ramfa-seo-tools/blob/main/docs/fa.md)
 
-| Focus | The work behind it |
-|:--|:--|
-| **Technical SEO** | Crawlability and indexing, site architecture, canonicals, hreflang and structured data. |
-| **WordPress & web systems** | Performance troubleshooting, integrations and the technical foundations that keep a site usable and maintainable. |
-| **AI & automation** | Practical assistants and workflows, with human review where the decisions matter. |
-| **Digital growth** | Search Console, analytics and experiments that help decide what to improve next. |
+## Two investigations worth a closer look
 
-### How I approach a problem
+**[Why a WooCommerce or WordPress release needs a source check](https://insights.ramfaseo.se/wordpress-duplicate-canonical-second-doctype/)**<br>
+A page can look fine while its source contains a second document declaration or two canonical tags. Here’s where I look when a template and an SEO plugin both emit metadata.
 
-**Understand → Diagnose → Prioritize → Build → Measure**
+**[How Vedette Legal appeared in Maps and AI search](https://ramfaseo.se/en/case-studies/vedette-legal/)**<br>
+An answer about a named firm cited its website. A separate question asking for suitable firms left it out. The case records which question produced which result and where the evidence came from.
 
-I start by finding the cause, then make the smallest useful change and check the result. A good handover should explain what changed, why it changed and what to watch next.
+## Work with me
 
-### Beyond GitHub · Instagram
+I work in Swedish, English and Persian, remotely or by appointment in Lindholmen, Gothenburg.
 
-Find me on Instagram at **[@ramin_amirhaeri](https://www.instagram.com/ramin_amirhaeri/)**. It's another place to connect around SEO, AI tools and digital growth.
-
-<div align="center">
-  <a href="https://www.instagram.com/ramin_amirhaeri/">
-    <img src="./assets/instagram.svg" alt="Visit Ramin on Instagram — @ramin_amirhaeri" width="100%" />
-  </a>
-
-[**Visit @ramin_amirhaeri on Instagram ↗**](https://www.instagram.com/ramin_amirhaeri/)
-</div>
-
-### Notes from the field
-
-I write about the technical decisions behind search performance on **RamfaSeo Insights**. A few places to start:
-
-- [**Canonical tags** — choosing the right signals for duplicate URLs](https://insights.ramfaseo.se/canonical-tags-explained-how-to-fix-duplicate-content-without-killing-rankings-real-world-rules-not-theory/)
-- [**Hreflang** — getting multilingual and regional pages working together](https://insights.ramfaseo.se/hreflang-done-right-avoiding-international-seo-chaos-on-multilingual-sites-without-creating-duplicate-content/)
-- [**Programmatic SEO** — deciding which pages are worth building](https://insights.ramfaseo.se/programmatic-seo-keyword-research/)
-
-[**Browse all articles ↗**](https://insights.ramfaseo.se/)
-
-### Let's connect
-
-[**Ramfa SEO ↗**](https://ramfaseo.se/) · [**Instagram ↗**](https://www.instagram.com/ramin_amirhaeri/) · [**LinkedIn ↗**](https://www.linkedin.com/in/ramin-amir-haeri/)
-
-If you're working through a technical search problem or building a useful workflow, I'd be glad to compare notes.
-
-<div align="center">
-  <img src="./assets/signature.svg" alt="Less noise. More signal. — Ramin Amirhaeri" width="100%" />
-</div>
+[**SEO-konsult i Göteborg**](https://ramfaseo.se/) · [**English**](https://ramfaseo.se/en/) · [**فارسی**](https://ramfaseo.se/fa/)<br>
+[Contact](https://ramfaseo.se/en/contact/) · [Ramfa SEO Insights](https://insights.ramfaseo.se/) · [LinkedIn](https://www.linkedin.com/in/ramin-amir-haeri/) · [Instagram](https://www.instagram.com/ramin_amirhaeri/)
